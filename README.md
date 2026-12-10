@@ -6,7 +6,7 @@ Inspired by Gireesh Kumar Reddy.
 
 ### They Call Him OG
 
-Cinematic film fan concept, presented by Zyberlane.
+Cinematic film fan site, presented by Zyberlane.
 
 [Live Experience](https://og-website-zyberlane.vercel.app/) ·
 [Zyberlane](https://zyberlane.com)
@@ -19,14 +19,14 @@ Cinematic film fan concept, presented by Zyberlane.
 
 ## Overview
 
-OG is an unofficial cinematic fan concept with scroll-driven storytelling, rotating photographic compositions, circular transitions and a 55-second guided showcase.
+OG is an unofficial cinematic fan site with scroll-driven storytelling, rotating photographic compositions, circular transitions and a 55-second guided showcase.
 
 ## Project Details
 
 | | |
 |---|---|
 | Project | OG |
-| Category | Cinematic film fan concept |
+| Category | Cinematic film fan site |
 | Type | Adapted fan project |
 | Presented by | Zyberlane |
 | Status | Live |
